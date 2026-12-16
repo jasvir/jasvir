@@ -22,6 +22,16 @@
 </details>
 
 <details name="island-profile-view">
+<summary>Pegasaurus</summary>
+<p align="left"><a href="https://jasvir.github.io/#project-pegasaurus"><img src="./assets/profile/island-pegasaurus.svg" width="100%" alt="Pegasaurus — explore the interactive island"></a></p>
+</details>
+
+<details name="island-profile-view">
+<summary>Certainted</summary>
+<p align="left"><a href="https://jasvir.github.io/#project-certainted"><img src="./assets/profile/island-certainted.svg" width="100%" alt="Certainted — explore the interactive island"></a></p>
+</details>
+
+<details name="island-profile-view">
 <summary>About Me</summary>
 <p align="left"><a href="https://jasvir.github.io/#entry-homepage"><img src="./assets/profile/island-homepage.svg" width="100%" alt="About Me — explore the interactive island"></a></p>
 </details>
